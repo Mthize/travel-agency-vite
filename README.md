@@ -2,6 +2,8 @@
 
 PalmView is a premium luxury resort and villa website concept focused on tropical island stays, availability, reservations, travel inspiration, and high-end visual storytelling. It is built as a polished front-end experience with cinematic visuals, a dark resort-style interface, elegant typography, and clear paths for exploring stays or starting a reservation.
 
+![PalmView homepage hero](./PalmView.png)
+
 ## Project Overview
 
 The goal of PalmView is to make a resort website feel calm, expensive, and easy to move through. The home page opens with a large scroll-driven canvas hero, then moves into villa pricing, destination-style content, and strong reservation cues. The supporting pages keep the same visual language while giving each part of the site a clearer purpose: availability planning, destination browsing, gallery browsing, contact, support, and service-style landing pages.
@@ -191,7 +193,7 @@ This project uses npm. The repo includes a `package-lock.json`, so npm is the sa
 ### 1. Clone the repo
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/Mthize/travel-agency-vite
 cd travel-agency
 ```
 
