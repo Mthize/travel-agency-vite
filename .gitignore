@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+
+# Production builds
+dist/
+build/
+
+# Vite / TypeScript cache
+.vite/
+*.tsbuildinfo
+node_modules/.tmp/
+node_modules/.vite/
+node_modules/.vite-temp/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Local editor / OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Local tooling state
+.agents/
+.codex/
+
+# Source/export scratch assets.
+# Runtime media lives in public/hero-frames and public/videos.
+Frames/
